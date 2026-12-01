@@ -1,0 +1,14 @@
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+*.bin
+*.elf
+*.map
+__pycache__/
+*.pyc
+.DS_Store
+# a picture of your own, made by tools/picture.py
+firmware/main/picture_local.h
+picture_local.png
+captures/

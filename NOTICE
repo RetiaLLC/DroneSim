@@ -1,0 +1,19 @@
+DroneSim
+========
+
+Where each part comes from and under which licence it is.
+
+| Part | From | Licence |
+| --- | --- | --- |
+| firmware/main/tx.c, tx.h, main.c | Derived from the bench Remote ID transmitter of RetiaLLC/esp32-c5-drone-detector (transmitter/main/main.c, firmware c5-test-tx-0.2.0) | Apache-2.0 |
+| firmware/main/test_frames.c, test_frames.h | The same project, unchanged | Apache-2.0 |
+| firmware/components/opendroneid | opendroneid-core-c, https://github.com/opendroneid/opendroneid-core-c, commit 849c03adbe0cdd68997a462fafab397edcfe53f3, with the changes listed in its UPSTREAM.md | Apache-2.0, see its LICENSE |
+| firmware/main/fonts.h | Glyphs of Terminus Font, Copyright (c) 2010 Dimitar Toshkov Zhekov | OFL-1.1, see LICENSE-fonts.txt |
+| firmware/main/video.c, video.h | Written for this project. The way to the transmit DAC (two calls into the vendor's PHY library, one register and its bits) is read from https://github.com/sjunger/esp32-sdr-trx, firmware-c5/src/radio.c, a port of https://github.com/jochenhammes/esp32-sdr-trx built on https://github.com/h0m3us3r/eSpDR, all 0BSD. No code of them is copied | No licence chosen yet |
+| firmware/main/panel.c, panel.h, screen.c, screen.h, board.h; tools/ | Written for this project. Pin numbers and the facts about the expander and the touch chip are read from Waveshare's board support package for the ESP32-C5-Touch-LCD-2.8 | No licence chosen yet |
+
+The Apache-2.0 text is in LICENSE-Apache-2.0.txt. Files marked "No licence chosen yet" are Retia LLC's and are
+not yet offered under any licence: the owner decides before this repository is made public.
+
+The vendor PHY libraries of ESP-IDF are linked at build time from an ESP-IDF installation and are not part of
+this repository.
